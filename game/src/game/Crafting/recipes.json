@@ -1,0 +1,29 @@
+[
+  {
+    "id": "healing-potion",
+    "name": "Зелье исцеления",
+    "ingredients": [
+      { "id": "herb", "quantity": 2 },
+      { "id": "water", "quantity": 1 }
+    ],
+    "result": { "id": "healing-potion", "quantity": 1 }
+  },
+  {
+    "id": "sanity-potion",
+    "name": "Зелье рассудка",
+    "ingredients": [
+      { "id": "wormwood", "quantity": 2 },
+      { "id": "moonstone", "quantity": 1 }
+    ],
+    "result": { "id": "sanity-potion", "quantity": 1 }
+  },
+  {
+    "id": "torch",
+    "name": "Факел",
+    "ingredients": [
+      { "id": "wood", "quantity": 2 },
+      { "id": "cloth", "quantity": 1 }
+    ],
+    "result": { "id": "torch", "quantity": 1 }
+  }
+]
